@@ -304,8 +304,8 @@ fun IdeaApp(
                     .testTag("search_input"),
                 placeholder = { 
                     Text(
-                        text = "Cari ide atau label...", 
-                        color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f),
+                        text = "Cari ide atau label...",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.9f),
                         fontSize = 14.sp
                     ) 
                 },
