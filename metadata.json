@@ -1,0 +1,6 @@
+{
+  "name": "Catatan Ide",
+  "description": "Aplikasi pencatat ide tiba-tiba dengan kategori, pencarian cepat, dan pengingat lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
